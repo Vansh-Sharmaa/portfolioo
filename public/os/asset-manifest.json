@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "./static/css/main.c97a864e.css",
+    "main.js": "./static/js/main.581c636b.js",
+    "static/js/787.fd4b5d69.chunk.js": "./static/js/787.fd4b5d69.chunk.js",
+    "static/media/MSSansSerif.ttf": "./static/media/MSSansSerif.aa14e7b110864a3c2e08.ttf",
+    "static/media/ee.jpg": "./static/media/ee.7656e3a317181c8a39b1.jpg",
+    "static/media/Terminal.ttf": "./static/media/Terminal.6a1b7290048681921b2c.ttf",
+    "static/media/neverGiveUp.jpg": "./static/media/neverGiveUp.c9ee4e48677de77065a9.jpg",
+    "static/media/Millennium.ttf": "./static/media/Millennium.e16d74a8e8e0567ce30e.ttf",
+    "static/media/Millennium-Bold.ttf": "./static/media/Millennium-Bold.cd5e3be832ebd008c852.ttf",
+    "index.html": "./index.html",
+    "main.c97a864e.css.map": "./static/css/main.c97a864e.css.map",
+    "main.581c636b.js.map": "./static/js/main.581c636b.js.map",
+    "787.fd4b5d69.chunk.js.map": "./static/js/787.fd4b5d69.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c97a864e.css",
+    "static/js/main.581c636b.js"
+  ]
+}
